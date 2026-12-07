@@ -1,319 +1,70 @@
 {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "stocks": [
         {
-            "code": "1416",
-            "name": "廣豐",
-            "close": 17.75,
-            "volume": 19803,
+            "code": "2314",
+            "name": "台揚",
+            "close": 1.91,
+            "volume": 1972,
+            "percentage": 9.77,
+            "news": [
+                {
+                    "title": "【09:00 即時新聞】台揚(2314)盤中勁揚近一成，終止上市議題持續牽動股價 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVl4OEhLcWVRV0J4U0RNVGtUYlo1ajhZN01iQmNnd2h0WFhYeHo1V0hobFoyeTZ2dXVpZ1VBQlkxcTYzV0xES1RSZk40T2NWaEw2SkNmc2lDaVBSc19CcUJTaC1vQWdsZU5uZDRyQTZQTExIMWpydm84WnJvYUhiMmhaTVREaWczZHAxYkl3?oc=5",
+                    "pubDate": "12-07 09:04"
+                },
+                {
+                    "title": "台揚（2314）股價漲停衝1.91元！12/21 即將下市，現在買進還有機會嗎？ - TOP1markets",
+                    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUluSm11empHVXVQZUx6bjJJeGJLME9reW9sUzVVSV9mMkJ1OW5scTJVY0MwcThSQWNMYTBTNWtfa2p4TkZvMk9xMnZ3WkhRTldVaDUxUTNNd3pDOE9MQjNlTldMTGpFbmZLUTB2RGRqZV94aDhGRTIyS0JYSzEwUU1meVJOZHRUdkk5OWNFMVY5ckE?oc=5",
+                    "pubDate": "12-07 10:20"
+                }
+            ]
+        },
+        {
+            "code": "2497",
+            "name": "怡利電",
+            "close": 36.05,
+            "volume": 1057,
             "percentage": 9.91,
             "news": [
                 {
-                    "title": "【11:56 即時新聞】廣豐(1416)亮燈漲停，營收續強成盤中焦點 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEJoMHQ1Ml85dDB4c1UwNEg4dGlWTUl6V0NKNHlsZFNNOUo4MTM1cWxPYXJzN2VTUEhJZ2xtZkVMelZjUWthcjluSGtEM1RJS2RSLWRxNVZwdWlUczVsU2MtSlVkdFkxZ3hxcjFTeGVCWlZJTEtTQkNkTmNVSEQ4OUd1SnVYd25aZXc2WVNR?oc=5",
-                    "pubDate": "12-03 11:57"
+                    "title": "焦點股》怡利電：11月營收創新高 逆勢漲停 - 自由時報",
+                    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vVl9pNE9VRFVLMUpaVWhsWUF6TzhlcTZRNlF2NGstYkhaRkpuSnQ5eVdXdzhjSWZaYV83MDRZRG55NENDSzhqMHFEaU9ZQlE4WlBCOHowYw?oc=5",
+                    "pubDate": "12-07 11:09"
                 },
                 {
-                    "title": "今日漲停股｜台股開高走低重挫逾千點，資安軟體與電子代工逆勢突圍，金寶、零壹、康霈齊亮燈 1204 - 永豐金證券",
-                    "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPamkxVXB3VTJmRFhSbzlSRk1fOEwwa2xFSGFUTlEwY0VCY2N0REJsTkpab3pIUTJoSUxoRDFUWk1pMzRBOU1fV0NqeW5Gc2paZWgyRjlNcC1UUk9jNGFNN3RhOUpLc25qXzhUVXVnVk1BVFVrb01NNXNqVE9reUU2a2YzSUl0TDJNV0h3U3lldGt5dHdUamVoTWVlaldVSHhsS3pCZnZnMjJnM0JVWXZmZWRjUG1acndvcEZ2U013Y1RVTXVvOHBidjgwajVQRVpwYTVCS1NldkVmZjR3dklDQ2hDeU9QVkptSFJoYi14ZktRdjlUT2tiZ0QyczlsTVAySmlJdENLeDBWa1FZN1prMFRCRzZaQ3RSVzdvTHl0N1N4Q3h3dTg4d195NmE1NFVSM3JKc1Jtb0pUZW1zZmNOOF95YlYweVRfYW9IcVN1eTl0VHVLY0Y4VmlHUmRWaEVXbWpMX3hiUnFGWXNmV3hxTktXVURBSGY2MVZkeS1NT3RyalM5ZU43WWU3dllqX3RMb0xGWlBrM1NRRmVGSGlVVFg5Z2RudnlmdTROSjQxZzRNWVNuUUw0SlZYaFFSS0Y5bjA4WUpMazdCLVpmcEpUVnNmUnV4T2hIc3FyQjJpaGxEanZyMF93d05QWWxQX0Vfd2NNdjBNaEFmdlc4NUE0LXQ0OVE2WHZROVZkU3oxYmNYajZsYURSbnozVWtrdHlZdjNWUVJTc2hnSjhLY3VoMDFhMmNISGljUUEwMElZM0piRm9NMHR1MTg4bzFSTTZsc2FpOVZwNA?oc=5",
-                    "pubDate": "12-04 15:28"
+                    "title": "滿盤綠光僅2檔苦撐！「這檔」傳21日終止上市、連吞13根綠燈逆勢漲停怡利電持營收首破6億大關同步亮燈 - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNdktudHlPY3RNY25ybGxhZU5BY3Z5M2c1WkpyRW1zZFJlanJrbGVVSy0zY25yTTRTaklZZV82UkhDdVVjdjFwUTUxcEVxX0hqdWZia3cyUE9fZ3NBd3ZxLVRFR3ZuTUxyYW1MbVJjSV9SMnZWcmJYSDlhcDhESmUxRGpSYVF4VEtDanZ5bEhLY2tYUUg2dlppMGJPVnRqOUdQbE1sWlIxcXN6TjdiT29DWG9IN0tVaUdvcVJuUFRLcF8xUXl6OUVxMGxWdFZ0VDJOVF9MQkM3bWJkTzlJcHJXSV9LTktkak5PQm1ESm9Id2JybDdqZThLOTNJQ1FxVHU3VGNoeUY1S0dXcExEV0hxbmhmNGw2SWxJOXIxUnYtZFZSdUh5NWZTX1hvd29QVFVkcmcxRDV4eGFqaVYtbkhaSUE4ZHR1dVVkVnFhY2ZxV1RacnNQTUJYdGQxbk9MOTdoYVNUYjFDaENhQUg5MjUzVjZkT1ZIbWJ1UjA5ZVlFUTRfMTlQa0QwdVZsZjR6QS1TVkwwOUdxS09RTEUwYW5DRkZNRVRkdzN5RXpiUG5YTThCUXRNcGFxT3RLNko5SGRrTkszYUROQmJGZkQ0b1doN3JvOXVaNjRRTnFxRFlTOGttSTA3aFl0TG8xTlFCaDBXWXhncldjU3BPZnBQUFIzODFBSjQ5emtEb1VWNTFyRklVbU1MVDYxeU5kLW9LV0dKTlp0djlpZ0lQY1JNTFhwZDJNZmhuVjh2MG1LZ3ZMYWFBNkw5bVNlSw?oc=5",
+                    "pubDate": "12-07 10:03"
                 },
                 {
-                    "title": "【09:51 即時新聞】廣豐(1416)亮燈漲停，市場聚焦營收與獲利成長動能 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjdXRUtLVEViYXNzblk5WWRiZm1mZHZnbkUyMXZJcnIxLXZJZUhLU2I4cTlfNGtuNGIycGNubThfWXJldnE2NGhBMjRJTVdoSVM2bjhrQnVzWUpSLV9Qb0k5TE5TMGt3ZlNtYndpeGE0cWhoNHBVMzdvNXRzdlNMSFRCeWNmaEU1MnVjZTl3?oc=5",
-                    "pubDate": "12-04 09:51"
+                    "title": "資安股普鴻、全景軟體、安碁資訊再飆漲停！力旺、怡利電、台揚齊亮燈 訊連攻頂鎖不住 - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUnIxeTJOalA5UV9XOV9SV01ibzRvaVRlX3Jxakl5am43V0dxb29maUJOQUFLVkxVU0xKMlVyaHM1LVRIUTQyeVVPQ2NuRHFycmFmWUpKbWg4aXpnci1uRk85SG1sc3VKVkJXODdWR0VXZl84dG9ZYmdpeXhHbjJiSUttWVFhNEZKWG9PUDBzcDhXRWNjN0J2WjVTbGI5NEhhaXFhelBzQnRrd2hsUFlqMDM5aVAwWHg4MGhHMDZDRjBQTEk3SV8tNGpKVldIdzkwTTZRVDlfV3ZsR2RnRTJqMEU0dUFBMHRmTmhVZ2RITnZ3ZjBoUC1IMjJqcFYzTVZzNUFtTHJvMEN2dUFxNExUQXJtMy1aT2xvbWRjNlVOZTFyQmJXcXlCX2ZRY2R3UTl5OGJVWUw3cmpzMlVaSklZektDbW9tajZabTZjdXV1SVU1WlFrY1JhU0t2c2FDajFCQkFFYnpZeTY?oc=5",
+                    "pubDate": "12-07 10:15"
                 }
             ]
         },
         {
-            "code": "2312",
-            "name": "金寶",
-            "close": 28.5,
-            "volume": 36592,
-            "percentage": 9.83,
+            "code": "2923",
+            "name": "鼎固-KY",
+            "close": 36.15,
+            "volume": 232,
+            "percentage": 9.88,
             "news": [
                 {
-                    "title": "今日漲停股｜台股開高走低重挫逾千點，資安軟體與電子代工逆勢突圍，金寶、零壹、康霈齊亮燈 1204 - 永豐金證券",
-                    "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPamkxVXB3VTJmRFhSbzlSRk1fOEwwa2xFSGFUTlEwY0VCY2N0REJsTkpab3pIUTJoSUxoRDFUWk1pMzRBOU1fV0NqeW5Gc2paZWgyRjlNcC1UUk9jNGFNN3RhOUpLc25qXzhUVXVnVk1BVFVrb01NNXNqVE9reUU2a2YzSUl0TDJNV0h3U3lldGt5dHdUamVoTWVlaldVSHhsS3pCZnZnMjJnM0JVWXZmZWRjUG1acndvcEZ2U013Y1RVTXVvOHBidjgwajVQRVpwYTVCS1NldkVmZjR3dklDQ2hDeU9QVkptSFJoYi14ZktRdjlUT2tiZ0QyczlsTVAySmlJdENLeDBWa1FZN1prMFRCRzZaQ3RSVzdvTHl0N1N4Q3h3dTg4d195NmE1NFVSM3JKc1Jtb0pUZW1zZmNOOF95YlYweVRfYW9IcVN1eTl0VHVLY0Y4VmlHUmRWaEVXbWpMX3hiUnFGWXNmV3hxTktXVURBSGY2MVZkeS1NT3RyalM5ZU43WWU3dllqX3RMb0xGWlBrM1NRRmVGSGlVVFg5Z2RudnlmdTROSjQxZzRNWVNuUUw0SlZYaFFSS0Y5bjA4WUpMazdCLVpmcEpUVnNmUnV4T2hIc3FyQjJpaGxEanZyMF93d05QWWxQX0Vfd2NNdjBNaEFmdlc4NUE0LXQ0OVE2WHZROVZkU3oxYmNYajZsYURSbnozVWtrdHlZdjNWUVJTc2hnSjhLY3VoMDFhMmNISGljUUEwMElZM0piRm9NMHR1MTg4bzFSTTZsc2FpOVZwNA?oc=5",
-                    "pubDate": "12-04 15:28"
+                    "title": "加權指數重挫 2,077 點，創歷史第 4 大跌點！股災 3 大潛在原因、重災區與避風港一次看｜股市話題 - 永豐金證券",
+                    "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQek9MWXprOXRIMlpEUDlMaGlDZUhsSDlveWJXLUdOc1l5bkRqYUpDYnZmbnVJQTVvZHZXYUdkS3hXQmx0OTB3bkhHc1pCbm9keTg3MW80RWl4TUZORnh4NU1jMUtybXRmXzNsYURaaGdaNF9wU19WUTgtYTNKSmVYb2lxMndIWENibjBkb0lFcWxlMXNGNUZjT0xVV2NRaE5wdmhwR0hQZENoeDd1a3BZN0NXTzY5ZEZ0X1VIUGEwV3RjSFc0VWwzOEQwNVhEeGlGQ2JRSEh4Rkt4bk1iNUs5TVlwMTQ3OWNnNUloRE5YTzJSUzlqaUpqSTRKTzM0S2dfdmNNUmxubmljbnRNekNrTWllSEwybm1SaGluQjFVZzFiczlMazJITVJyMkJTNGIya05aNURicXQtNkZua0xtZmZHcW5hUU0xWEVqTy1mSWlqb295M29vYUpmUnMwRVM0RFFPb0I0emVEU2tQLTh5NkpNZk5RT2hUMEZibU5oeUFVR0s4Yl8yZ2lULTJFS1pQV2c2UU8wRVVSZjZmbGtBUXpzTHQzTldPaXV3Z0ZsUlA1c2c3VjgyUlo2ZE95TWVvbEZnWnlQSDY5NFJYb2tSU2FtZUlYNHJoUkdIUHUwblltOF9fNmx5aXJheVJRVnphd2VuSkFnTnl5aGFZM3R5ZjU3Q0UwMVpFdWxSanl1MHdKRTI1UkdxbU1rZDRaX0JHMWluRHFBeHF0T3Q3U29WQ1NtZDRTOXM?oc=5",
+                    "pubDate": "12-08 01:56"
                 },
                 {
-                    "title": "【即時新聞】金寶法說會聚焦三大方向發威！盤中飆上28.5元漲停鎖死 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3RUTVhNMkVaLWdSbW1pbjJRZ3VQeVBLOFBVYmRWcUljeTI4YURyU29RTVZjWFN1b1hTb2lLeEQybWFzclJ1T3ljZTZSUTJieVlJaTBybnp1VmVtanQ5S1JFQTBtWVhoV2F1RWtQWHRTZklNdTViQUkzVGNOakVWYUlka25vRVBEYXJBQ3Z5dUo?oc=5",
-                    "pubDate": "12-04 14:57"
+                    "title": "【12/7 台股收盤】跌逾 2,000 點，0050 換股名單 - 口袋證券",
+                    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SdTNKemJRbmpua2lTZDZLYWtSUmNKcFIyUTJzVzQ2TkRnMl9pM0JKMHc3TFFxbjh0cDdocHBtS1QwNENwaDBoNHNVU3J6YUptVl9meFhlTUk0aGdOeEd6T2w1U0hFQQ?oc=5",
+                    "pubDate": "12-07 14:34"
                 },
                 {
-                    "title": "ㄧ字開盤～帥 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52TFJINlh6MGUzU0kzVEhaaDB5QkJmYUZtajR3TFRkb1B0ektXSjg2N3YwNmozQjhTSzJBS29TdTlDNHF1UzgwTl9WeU03Qk1ESDVyQnhBVkk?oc=5",
-                    "pubDate": "12-04 09:29"
-                }
-            ]
-        },
-        {
-            "code": "2380",
-            "name": "虹光",
-            "close": 11.65,
-            "volume": 204,
-            "percentage": 9.91,
-            "news": []
-        },
-        {
-            "code": "3029",
-            "name": "零壹",
-            "close": 151.5,
-            "volume": 15233,
-            "percentage": 9.78,
-            "news": [
-                {
-                    "title": "零壹、精誠全漲停！八大科技巨頭罕見聯合示警 資安族群紅燈潮再起 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxNb0hWTVh1QldhNWViajlndVd3eS1meC0wTjVOa1l3MHJlM0xIQXNHSV9uSWh4N0dEYTlDank2d09JVzgzNHpvTTg0UkszZVJqOHRseEpGaGRsU3Q3bFNOcTNCdUNRZkhGdFBWVXItLWhlc1JZNFl5TWlhcFVLWkNaSWNJVV9YTXBGMEpxLVpmVEI2N3ZKVEgyc3BNNE96V0x0Z2FpM0k0bU0zTGwwcE0wMndHV29mNU5YVTZ1azZnRFJtYV9Kaml6clYwQjMtbjFEZ1Y5YmxRd0RyOHRDNFF6MHA4VlI1S0tIVV9YVEFvOHcyRzdrNGR1emxvLVNqX1lxSk9NdzZyV0dueHd5M0VDUnBUTjVyQTBRSjFhZ2k3a2xDX0JNSDZDMldIcXdxZHpwY1FwSnQ5MF9LVC1VQTNuV0FwOUJpRkg5WTNrVWxXdU5PVDNYWkVkNEVvQXkweWNaTEd2cU4welUwTGJsUURVOFFTUTR1RTJQY0lmd3JvZ2U0TnpaS3k2aDU5SW5CLTdVenNnQUgxMEI0aWlHSHBhMl9CQ1JqanNNa190YjQ0VHZTUHFSS181SHNPSldBMUxIeFgyTA?oc=5",
-                    "pubDate": "12-04 09:59"
-                },
-                {
-                    "title": "零壹(3029) 前三季 EPS 5.83 元 資安、AI 基建與 HPE 代理成為成長動能 - 理財周刊",
-                    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91S3JBSGpfVXVPOUIxVUxpREY1NjJFcnVBb2pjYWtEeDNlLWQ3VENZdXhEUndWRXNlWDdiV0g4a0lxUzBueVlmRzlGNElfTnFOVTVHaDQtMjRhNmJDS2hrYUFrR1pTcTg1SWx3X0ZxUQ?oc=5",
-                    "pubDate": "12-04 11:40"
-                },
-                {
-                    "title": "今日漲停股｜台股開高走低重挫逾千點，資安軟體與電子代工逆勢突圍，金寶、零壹、康霈齊亮燈 1204 - 永豐金證券",
-                    "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPamkxVXB3VTJmRFhSbzlSRk1fOEwwa2xFSGFUTlEwY0VCY2N0REJsTkpab3pIUTJoSUxoRDFUWk1pMzRBOU1fV0NqeW5Gc2paZWgyRjlNcC1UUk9jNGFNN3RhOUpLc25qXzhUVXVnVk1BVFVrb01NNXNqVE9reUU2a2YzSUl0TDJNV0h3U3lldGt5dHdUamVoTWVlaldVSHhsS3pCZnZnMjJnM0JVWXZmZWRjUG1acndvcEZ2U013Y1RVTXVvOHBidjgwajVQRVpwYTVCS1NldkVmZjR3dklDQ2hDeU9QVkptSFJoYi14ZktRdjlUT2tiZ0QyczlsTVAySmlJdENLeDBWa1FZN1prMFRCRzZaQ3RSVzdvTHl0N1N4Q3h3dTg4d195NmE1NFVSM3JKc1Jtb0pUZW1zZmNOOF95YlYweVRfYW9IcVN1eTl0VHVLY0Y4VmlHUmRWaEVXbWpMX3hiUnFGWXNmV3hxTktXVURBSGY2MVZkeS1NT3RyalM5ZU43WWU3dllqX3RMb0xGWlBrM1NRRmVGSGlVVFg5Z2RudnlmdTROSjQxZzRNWVNuUUw0SlZYaFFSS0Y5bjA4WUpMazdCLVpmcEpUVnNmUnV4T2hIc3FyQjJpaGxEanZyMF93d05QWWxQX0Vfd2NNdjBNaEFmdlc4NUE0LXQ0OVE2WHZROVZkU3oxYmNYajZsYURSbnozVWtrdHlZdjNWUVJTc2hnSjhLY3VoMDFhMmNISGljUUEwMElZM0piRm9NMHR1MTg4bzFSTTZsc2FpOVZwNA?oc=5",
-                    "pubDate": "12-04 15:28"
-                }
-            ]
-        },
-        {
-            "code": "3051",
-            "name": "力特",
-            "close": 19.15,
-            "volume": 846,
-            "percentage": 9.74,
-            "news": [
-                {
-                    "title": "分析師：特斯拉估值高企 SpaceX合併交易或面臨高價接盤風險 - TradingView",
-                    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45NmNWbDMzRFRURWRoS05WN0l4emxiOFBGQTVUZnE5VmE5MWRSV3BMSmlIRHJscHpzRld2dUI3X2pDeXplWmNCZkYzTGZVWGFCOWVMN29sSmN6MnN1TVZmdVdWQV9NM2NaUXc?oc=5",
-                    "pubDate": "12-03 19:48"
-                },
-                {
-                    "title": "特斯拉太貴誰買單？本益比195倍 SpaceX合併恐當冤大頭 - AAstocks",
-                    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQ1o5Y0c1MHdYbEhQcmxTNlZQaXVHbnpwcjNNdFdXaW91ZGN6Z1BzTmtpRHNTV2Q2RkJtbHpzbDRHUmd1Z0tKY2pMN0pvMUhrZlpOd0JIUExHSnNFb3R0bmM3Yi1ULUxuTFdDSm5B?oc=5",
-                    "pubDate": "12-03 20:21"
-                },
-                {
-                    "title": "*ST瑞茂：相關核查工作已完成 股票明起復牌 - TradingView",
-                    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZ3g3NklJVWZBT2x0VTdmbmdJT3lCWEppUldGRm50S2FRM05yeVlRVDYyUWpjQXpZLTBEUlRvVDhBN1hZZVBiR3gtaWctTXI0Q1ZMUkc5QkJ2QzFtS0lEMExsWUhqT3NKS0E?oc=5",
-                    "pubDate": "12-03 17:54"
-                }
-            ]
-        },
-        {
-            "code": "3356",
-            "name": "奇偶",
-            "close": 64.3,
-            "volume": 1089,
-            "percentage": 9.91,
-            "news": []
-        },
-        {
-            "code": "3419",
-            "name": "譁裕",
-            "close": 10.65,
-            "volume": 625,
-            "percentage": 9.68,
-            "news": []
-        },
-        {
-            "code": "5203",
-            "name": "訊連",
-            "close": 60.0,
-            "volume": 1854,
-            "percentage": 9.89,
-            "news": [
-                {
-                    "title": "盤中速報 - 訊連(5203)股價拉至漲停，漲停價60.0元，成交859張 - TradingView",
-                    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KYlpkSktEY2dWU2tKdFJ3U2FLR2hXTnFielNJQVNCSTVWSndFeEZXV1JlUDl6eElxcnBoVm9PRTUwYkZGanBiRWhISnRwcFNhTy14bjNFWXh3RkJsWWFHc3RKdmk?oc=5",
-                    "pubDate": "12-04 11:37"
-                },
-                {
-                    "title": "陳建全：訊連人臉辨識全球第一 毛利率85%擁AI影音商機 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNd3Q1WEZfSWxRN3NXSzJjSzg4Z21hSnMxOVBtM1l4REU5VXRQcUpqY3lXVTJiMTN4TVZDUGtTb1R0bjNORWdwUDhmRnM2VHFLZFNzY0NyMXVIck9NRFg2UzRuTTNTeHgwNjdXOVJQZlp3V1dDdzBEZVNtUUlkekZ1UFRqMXl4SUFGWDI0YUhQQWVLTW8yLU1IS3dHWE00UmtWS0RxdHN0dVJ4NDJEWnZMYlY5VHdnNy1tMjFVSzVsdXlNMW5WakFHZkpXS2FhMVVFY1FMcjJIVFphUC1IMlpwOVJSWjBLM3RxN3BuOHBTWlNwbUJLUE5pRk0tRUxsdDdyMlBRVGFZd21wUlN1dFJjb2w2SHNROWg3VHhZQTJzYnFWRk5YVXpacXFQWkhkNy1fT3dXQ2NtcUIyTzlCSkt3UHJEeXVHcVUxckc5NHZVOXdFNUdz?oc=5",
-                    "pubDate": "12-04 21:01"
-                },
-                {
-                    "title": "財經週日趴（影）／陳建全：訊連人臉辨識全球第一 毛利率85%擁AI影音商機 - 民視財經網",
-                    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tZ3JKN182cWpSLVN3aU9lOXRta0tzMlVabmY2ZkFPQkYwbW1RbWxqX3hpU1hLaDJzYmtQcnFEOVRiX3RDcGVRblpTR19pQktSYzlKME10Wk1RTW82MHNzWXM3Q2JtQQ?oc=5",
-                    "pubDate": "12-04 21:01"
-                }
-            ]
-        },
-        {
-            "code": "6416",
-            "name": "瑞祺電通",
-            "close": 134.0,
-            "volume": 4146,
-            "percentage": 9.84,
-            "news": [
-                {
-                    "title": "瑞祺電通（6416）漲停隔天續航力－熱門話題｜股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ra2xNRi13WW5xQ21feUlBemNnZHJ6c1dlV0VsZFpuU3l3YmhXZjVxUFJXQmRBZ2pXdHVxMVNyRUZuQVpPYmRiVWQ4OTZDc19HSEQ5Z3dRdWFlWlJyaGx3Q19oUkQ2Yk5makpQb1VDNjJ4eEJiaGc?oc=5",
-                    "pubDate": "12-04 16:10"
-                },
-                {
-                    "title": "瑞祺電通（6416）漲停之後年度喊價－熱門話題｜股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1veTNFV3ZsRmZsdjBQMUpPYkhHdFQ0UkhSSDM0c2ZINy1FWXltREZTMExXQXZrbVZYRGE4b3pZTmw3TmFET1NTbGVtdFMzckxPZVFmUzRtR0NHZGlHVEE?oc=5",
-                    "pubDate": "12-04 03:21"
-                },
-                {
-                    "title": "6416 瑞祺電通- 立端120瑞祺200 - 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sRE5vUEZRRFNrdFMwMWVSbXBPS0QzNTN3Uk13RFdZZFNRNE1mbDNEMjZBRUJNMTJZejBjM1oxYS14UnlpMXRBcmFGYUtrQjUtUjBTRlpuSnM?oc=5",
-                    "pubDate": "12-03 22:11"
-                }
-            ]
-        },
-        {
-            "code": "6614",
-            "name": "資拓宏宇",
-            "close": 60.2,
-            "volume": 4430,
-            "percentage": 9.85,
-            "news": [
-                {
-                    "title": "【10:25 即時新聞】資拓宏宇(6614)亮燈漲停，主力買盤推升股價續強 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WVVIzbkpLbV9NVTU0MmtVZkJ3R0FPR3ZDZ1VqNjYzdTZ4OU14MFh1TWZSSWtsT20zNjdPYnlBY2Z2U3FMWEdXSXdYSG5wWGxDNEc3ZFFaSmI?oc=5",
-                    "pubDate": "12-04 10:28"
-                },
-                {
-                    "title": "低軌衛星拉回是買點！資安行情再添一把火| 蔡正華金錢道的貼文 - 鉅亨號",
-                    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wLUFyV0wzMGZYLW5WbVFQenJNVEhrNkNMNGJScFUyeXNFc0ZJRFY4alkyTXlOam9hbG1sWTdaSjZ4ZmdydWVvRA?oc=5",
-                    "pubDate": "12-04 12:56"
-                },
-                {
-                    "title": "2471 資通- 資服族群領漲，資通續亮燈，資拓宏宇一字漲停- 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yTjAtS1BKWUQ5NThJdC01c0dEeDFzUTNtQ2MxVDNIUWNYLTcxZWN6Zk1pRDFsRGdkaDVMbGZCR1lRRW5udnNrNUZwSUQ0YjVMbEYyRUtmRUw?oc=5",
-                    "pubDate": "12-04 10:03"
-                }
-            ]
-        },
-        {
-            "code": "6901",
-            "name": "鑽石投資",
-            "close": 13.4,
-            "volume": 1317,
-            "percentage": 9.84,
-            "news": [
-                {
-                    "title": "6901 鑽石投資- 鑽石終於要買庫藏股了，路孔明會覺得鑽石在圖利自己人嗎🤔 ... - 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aNWJEZVBfYlJoMGVjMThwblp1RVZsYW5pMktLalMyUGxfeEFFTDNEVEdFdDlsVFBhMVI2RDMtVWZ1bW8ySGJKaERRVmV3b1ZBUWtKdXNJV0E?oc=5",
-                    "pubDate": "12-03 19:38"
-                },
-                {
-                    "title": "鑽石投資12/4起預定買回庫藏股10,000張，區間價12.00~20.00元 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GNDRTZE1rakk0eXRBcEJSUk9TS1dIMVcySmtLX2JvVjJwV1lLMTJiWnRTNFNoYjBwWTBHbmVFUTBiVzBlS1o5UFl6VkVWUmFSN3QtZGNVZUY?oc=5",
-                    "pubDate": "12-03 13:41"
-                },
-                {
-                    "title": "【10:37 即時新聞】鑽石投資(6901)亮燈漲停，轉投資醣基題材受關注 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVpuWVpWU0loQXA0U2VrN2dmUnExOWNTM1dzQmNaaXIxTC1NaVM1ZWRqYjR4azZMNVR4STVJcXppeFR1Z3JsVElSWFFfeWpQc1JfLWJFUnQ3M195bl9BNUlIRTJQNFRtcHI4TVV1bTVtX1JPV3lWQUxmRXg5c0ktTUNjYjBjYVVyU25odDRR?oc=5",
-                    "pubDate": "12-04 10:38"
-                }
-            ]
-        },
-        {
-            "code": "6919",
-            "name": "康霈*",
-            "close": 75.9,
-            "volume": 11538,
-            "percentage": 10.0,
-            "news": [
-                {
-                    "title": "【09:44 即時新聞】康霈*(6919)亮燈漲停，庫藏股護盤題材升溫 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVBmeTN1THQ5dE5RVEI0WWxId09kZExoMWxyTlktN3hiRXg1U0tldGk3MHBGbFFtR2oybUpCcVQyTTRyR1FHMXpEYkc1dFFGVlJSYVhUTG1NR3FkVm9ZZEtDckhvRlNmMTFrdkkzLWctcHJKU09tV21mMTBvM0ZvWm54RDRkbHd6UVdoWUxn?oc=5",
-                    "pubDate": "12-04 09:44"
-                }
-            ]
-        },
-        {
-            "code": "7765",
-            "name": "中華資安",
-            "close": 405.5,
-            "volume": 3982,
-            "percentage": 9.89,
-            "news": [
-                {
-                    "title": "【09:38 即時新聞】中華資安(7765) 亮燈漲停，資安題材買盤急攻 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBza2FscUFmX3BlOGtDMl8zU21oN0h0RTRCdjYyMEpnbzlNOHhLSzl2aXhtcmtScHhxQ0k0cmtGMW00dUNDSzhoU1M2bmY2a05icHNnN204OF8?oc=5",
-                    "pubDate": "12-04 09:41"
-                },
-                {
-                    "title": "【即時新聞】中華資安營收飆3成亮燈369元，遭列注意股票還能追嗎？ - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFJbXJUNDVJVWFOemJkYjI5Tk1SQnJNVUlFZnZWdkFPUzh0cmlaY0JmTmEtVWpzRnQ3eG8tVmJUTjBMVl9HWVNHb2FDeGx2Q19TUXA0WmpYYzY2Y1JHZnhZNU1mN1p0RU5YMWtXM3lwalpZVUVteU1jdG1sbTBEdEdPdUQ3aGgxWXpwR05WRzI?oc=5",
-                    "pubDate": "12-03 10:31"
-                },
-                {
-                    "title": "台股15資安股檔漲停 中華資安逼近歷史高 - Yahoo新聞",
-                    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOOUN5UWE0dTNZVGFlbkw4QjF2Vm02VVlHVzZQNlRRcXN3UmlKQTQ0X2VLZ2Fhd1JXNFFPcVc3M1ZJQW5FNW5NNmlhclJ1alVvM01MeEdBZVVxUDFpSE9LLWlUdGNCQWFtZTZ5ZkVCZHBEUC1FWElmbVBzZzVGbjNOWFFkc01CcEhTdFA4a2d1VTdGYmwxTkg1bG9GZmp0VE1QVjcwbTZENVhZU2hvdnBTYkRwQ0F1Vnp6UG5vNXlSeUx0bXdHZndsS0NXUFVfTDRncTJWLV9xU2M2eWZ6czFaOHFIRWNPTEYyaDh1ZTNpTmcyLUZSdEQxRTVtVkkwN0FwQWtkRVhDRjZUM1Y4RjNibmtlRUtxZEJlWEN5ellvLXNtWTA?oc=5",
-                    "pubDate": "12-04 11:33"
-                }
-            ]
-        },
-        {
-            "code": "7768",
-            "name": "頌勝科技",
-            "close": 234.0,
-            "volume": 290,
-            "percentage": 9.86,
-            "news": [
-                {
-                    "title": "財經週日趴（影）／蘇威元：全國唯一CMP研磨廠頌勝科技 台積夥伴毛利率57.3% - 民視財經網",
-                    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44OFQ0dXB4UURqeGZkdlEteFNPNnFJNlRFeUpEWmxBMno1UkstdExjOGNTMW5oRjd0bVNnYUFBMEdJSFFJN1VEQUhoNFlYMXJSUUo3RnViWHpUc1FfaVNfWEpueTFZQQ?oc=5",
-                    "pubDate": "12-04 21:06"
-                }
-            ]
-        },
-        {
-            "code": "7823",
-            "name": "奧義賽博-KY創",
-            "close": 80.8,
-            "volume": 912,
-            "percentage": 9.93,
-            "news": [
-                {
-                    "title": "下班 1 分鐘：《奧義賽博-KY創》12/03 的 K 棒在說什麼？ - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UVmVZSk9uUkpzWEMzam1xcnlQSUYxZHRjTjdycEpPV2hsZ2M4bU5OdGxHd0xILXlMYUxGaGlQNWtoMm5hRU1pQklDZlhSSDhrS3lSOEtqUUo?oc=5",
-                    "pubDate": "12-04 07:23"
-                },
-                {
-                    "title": "資安及資服股逆勢大爆發11檔亮燈漲停- 上市櫃 - 旺得富理財網",
-                    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBERjBERF9HSVhJSkJaU19sNUlqZFlvMlBQLXpsMDVYV1QtaGNnY3dPcEZ4MVFmTE1ROHpZSl9mVHJtdl9zUHM0QVhKaEV0N2FXTWEwOVdWUlN1S1h0dGVUQTdGS2FEUzItTFE?oc=5",
-                    "pubDate": "12-04 11:45"
-                },
-                {
-                    "title": "資安股全面噴發！鴻海、王品接連傳遭駭，近10檔強攻漲停 | 下班經濟學 | 財經 - 風傳媒",
-                    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EaFBqeWE0N2hkSWRXVXdnZHBIZEJGTjY1T3JFZHJFLXRidHl0LWl1MWJqUUpvdGhuUDZSblFRSE8xZmFlMDlKZDBpOGJQQQ?oc=5",
-                    "pubDate": "12-03 12:54"
-                }
-            ]
-        },
-        {
-            "code": "8466",
-            "name": "美吉吉-KY",
-            "close": 19.35,
-            "volume": 133,
-            "percentage": 9.94,
-            "news": [
-                {
-                    "title": "千金股高力12/7起打入處置股票 雙鴻、力旺等50檔列注意股 - 自由財經",
-                    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sbG11YUR5TU1HWU44Mm5wUTJ2V29FVEI0bl9WUFh5bW1RTGoyWW1KdTQ2UFA5cXhma2owUGZJVXhXWkdnVE5SZHUwSlVSakhxb1dIUlgxQUQ2Nkc2MU91cElxcHHSAWRBVV95cUxNbGxtdWFEeU1NR1lOODJucFEydldvRVRCNG5fVlBYeW1tUUxqMlltSnU0NlBQOXF4ZmtqMFBmSVV4V1pHZ1ROUmR1MEpVUmpIcW9XSFJYMUFENjZHNjFPdXBJcXBx?oc=5",
-                    "pubDate": "12-04 18:37"
-                },
-                {
-                    "title": "6272 驊陞- 上市股價漲幅一週以來排行- 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6cm1BR3dSdnVfdGRzVGR0Yk1kdkx5eElSNGJTYVhmeENNYm5oWEoydGdjYUUwd3hXWFo3QTlWV2x3T1YyeWtXWTNzSzRFUFMwR1d4ZVp4WUw?oc=5",
-                    "pubDate": "12-04 17:12"
-                },
-                {
-                    "title": "《台北股市》注意股：4日60檔景碩、華新科、燿華、兆赫、敬鵬等- 上市櫃 - 旺得富理財網",
-                    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51NEhxcE9LNDVMYjE3WEMwTUFaQXFYbUhmV29rWkN0VElpczdaSW5ZZUVOZTZTQlVIQzNZYmRiRkRyb1ROaGM4SHprVURnTmh6N0J4aVo0eGpMUGhpZTdQVGQ2RXFwaHcxZUE?oc=5",
-                    "pubDate": "12-04 07:57"
+                    "title": "台積電重挫120元台股量縮跌2,077點三線盡失這家IP大廠啖資安財連收2根漲停板- 證券 - 工商時報",
+                    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ydlVGWWpOcUs5WjM0UkYzVUM0dDBBMWh4UFpqOGV6NHlxM01tOVZiRk1PeXFaTEFZWGhkUmJqYnI4M0ZVOG5WcURJRUp3VGhPVmQ1Rlp3d2dOcEp3eWc4?oc=5",
+                    "pubDate": "12-07 14:03"
                 }
             ]
         }
