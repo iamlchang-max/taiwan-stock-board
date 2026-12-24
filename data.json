@@ -1,197 +1,289 @@
 {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "stocks": [
         {
-            "code": "1213",
-            "name": "大飲",
-            "close": 6.88,
-            "volume": 4,
-            "percentage": 9.55,
+            "code": "1325",
+            "name": "恆大",
+            "close": 28.15,
+            "volume": 1936,
+            "percentage": 9.96,
+            "news": [
+                {
+                    "title": "新疆傳MERS病毒死亡 口罩股恆大、康那香、美德醫亮燈 9檔防疫股又起 - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQaXctbHc3YUttU2QtLVh4WTQxQkRhUTN2Qko0N2V4cG5Da3BBUU9LWGR5cm9Ya1Y2aFZYOFAtNDN1UVBoeWVpcllCcm1BNFd5SmN4WkxfUHJWcHpvX2xmRVBJZVd1Rl9YUkl4cUc1WUVXUk5RV0RPOUhBUHZ6b1IwdjZMUU4ya1FLazJOYUpQN1o2aTloOTNxY2o2ME9tcXlfU3ZXdWtTeDVlMVNYSmVESURFUTNKemRveVdtTE05bURPbld1S0Q1S0d4RkNHUTQ3bVp0T0ZxTjIxQzdDLVZ0eFRRdnY1SnRieWl1WFNQNlJ1cnB3ZnZhYVZJTDhyQm9WS1pBTWxjcENkblk2ZVhrZDU1Y2IzbWFWU3pQLXE3bjlrT3NLSEExOG9PQ3h3eTJ1dkVtX1VRcnVTMFp1bl9ib3lIdFl0b2ZXM0pCckZEbENNUmVmRUpmUk5vSW45RkIzWFB2cjdPTzEwRlNkMW9aQjUzMW94S2tPVWlURE1zUzc0a05YVl9pdkhWTTRwU0Itd3ZVeWRlUFRVTFhlUHVyVF91QWIxdVBXWUhMV1BEcUpIV3h5?oc=5",
+                    "pubDate": "12-24 11:33"
+                }
+            ]
+        },
+        {
+            "code": "1536",
+            "name": "和大",
+            "close": 42.15,
+            "volume": 1606,
+            "percentage": 9.91,
+            "news": [
+                {
+                    "title": "CoinGecko 報告：Bitget 股票永續合約交易量居全球第二，Reality 躋身代幣化股票前四大發行商 - 鏈新聞 ABMedia",
+                    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mVTI1LTdZajdfNUx5VmZrMjl1djRXVExwZTN1MlFaWDcxWTY4dkRpQnRUTkZxQWNkRzVZVzVtM1FIQ3NiWVVjVzliWDA0ejF2OVBFUHlidmFnTHRnNGMw?oc=5",
+                    "pubDate": "12-24 12:44"
+                }
+            ]
+        },
+        {
+            "code": "1604",
+            "name": "聲寶",
+            "close": 23.0,
+            "volume": 250,
+            "percentage": 9.79,
             "news": []
         },
         {
-            "code": "2349",
-            "name": "錸德",
-            "close": 9.51,
-            "volume": 4532,
-            "percentage": 9.94,
+            "code": "2316",
+            "name": "楠梓電",
+            "close": 157.0,
+            "volume": 7824,
+            "percentage": 9.79,
             "news": [
                 {
-                    "title": "台股綠光中還「這19檔突圍漲停」！生技股逆勢5檔亮燈 大飲、中環、錸德也爆量上衝 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQZVFZallLMXVtY1FoT0VjOXZ4aFBVTlZhYTl1Q0NjY2xoTzBBb0R1aERjd25XU0dmQ1NodjhtSGJ1RWh1RWxFWlpRMW1BbkVoVXBaQm9ZdFNiZXBQRnRiU0lJeHBlc0Nnek5ONUlWWEVMZTF0bzNJb0JzNFNCRGdWcnQtT1pWaWpubUVud1NjMm50Vm1xV3BQYnlKd3NQaktKOWU1XzRPUFVLTmpjcnQwXzBQZVRkSUN0c2lacWNFc1FPOXhRcVM5M2hWTlNMc3NROEVwbTVEQnlUa3FvWmU3U0V5SHBYU0FiYkVOLXZVWS1oampIb1p0VjRUYWZLNG5JWEliXzdaRFJEZ2VrdWc1bzB2dWRSenViZ25jRmdaeXJUT1hVOTJuQ1RSUENIOU9kQUYtSERiUEl0X0lnN0NNM1NhN3JDZVhwam1RdUhsbWlvXzdrY3htVGdkX0k3bm1LcmdjN1prb3psQjBzTXVtODJmM19TWWhka3V0TzFPV0c3cnR2?oc=5",
-                    "pubDate": "12-23 09:41"
+                    "title": "2316 楠梓電- 115/12/24盤後重點- 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuNGt0amRTNU9MMlROdXk3dURhQTdrajNQNXQyb2dKVDcybG5NRkt3VkZmV3RnUWlaTXhNdjdIRHozaU1qWXl4a0p2d09wVFgwTjc0a0Rsb2Y?oc=5",
+                    "pubDate": "12-24 19:38"
                 },
-                {
-                    "title": "【09:27 即時新聞】錸德(2349)亮燈漲停，市場聚焦餐飲與場域營運布局 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmttNk84V1RQZGk3a0E1eGVDTjl6TUd1RnJlX1hKaFVUaTFhbGw4ZU13cXh5LUNDcDZWbU1YR0p3Rzd3WFZqMnBkTnBhRzRkUktpTmxLakt6eEQwdUdEUllUOVF0VjJGdkstRncyVHhVNFZEYnR0ZE5vcHMxeWdUYVpFTGNVanpFS1hkMHVB?oc=5",
-                    "pubDate": "12-23 09:27"
-                },
-                {
-                    "title": "焦點股》中環：記憶體缺貨效應發酵 爆量直衝漲停 - 自由財經",
-                    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YNl9yblo4RjBOdDlPQV9PSU9tUnI3YmxCeW5fczNuZjdDR1czT29hRHUzb0ZiYllBMUY4azRnZ015S0pmd3JJQVlRN2dyenFmRFRiamEwT0Y3TmdZY2xz0gFkQVVfeXFMTmZfbjdjbzJGUkxkRE9kVFYxR1I4RVFJTHotejE1Q2pPLUNXMU9SdjI1eFIwRUY1VUlTZDJzV1VrNnNpNWExdC10SnFKZUdqLXc3UFZDYnB4MDlqUnA4Z2ZwcWE3TQ?oc=5",
-                    "pubDate": "12-23 10:15"
-                }
-            ]
-        },
-        {
-            "code": "3050",
-            "name": "鈺德",
-            "close": 9.97,
-            "volume": 1583,
-            "percentage": 9.92,
-            "news": [
-                {
-                    "title": "【09:27 即時新聞】錸德(2349)亮燈漲停，市場聚焦餐飲與場域營運布局 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmttNk84V1RQZGk3a0E1eGVDTjl6TUd1RnJlX1hKaFVUaTFhbGw4ZU13cXh5LUNDcDZWbU1YR0p3Rzd3WFZqMnBkTnBhRzRkUktpTmxLakt6eEQwdUdEUllUOVF0VjJGdkstRncyVHhVNFZEYnR0ZE5vcHMxeWdUYVpFTGNVanpFS1hkMHVB?oc=5",
-                    "pubDate": "12-23 09:27"
-                },
-                {
-                    "title": "《集中市場》集中市場12:00委買前10名 - 富聯網",
-                    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDcwaVlGN2VmRUp4UWlGUVo2VW5tVzVkNm1OeUp1VGJNSkw2WXpIcjlkclIyZmEwUnU3T2VQb1FnYnlxQlpfWGVZQWtvS2xPb3lYSExqd1daeXdEcWJTbEVJdmdNcnREM1N4T0NfVVEwTkY0Tmp4WFgyOFhNZ0NOTVFhQzRZM3Jw?oc=5",
-                    "pubDate": "12-23 12:05"
-                }
-            ]
-        },
-        {
-            "code": "3447",
-            "name": "展達",
-            "close": 23.1,
-            "volume": 1157,
-            "percentage": 10.0,
-            "news": [
                 {
                     "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3Q3NlN2dVVRT25KSld5Y3l6RE00S29lNG5Ra0lMTUxOU0xicktiWjNBa2U3TTNLYU5WWHBsbWtQZnc1bjlpa29EbXJ1Wi1hMDNadkkxN1VkTDhtWENVWldqVWFzMnFIcDdsZEoyREpBb1UzbmhSMzh1RU1WNFVHN2xjaDhKVkVxWkJPRWR3?oc=5",
-                    "pubDate": "12-23 09:17"
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTE5NTFOV093RU5DcllSeDhGYjlTNXNkWkhGc0E1Q1M5RlZjXzhfZVZuNVFSWHF0TFpjSEV5SW04YTRDcS1JY2RRQUNEV2tqSEVBT0h2cGl6d3czdU9EYThqMEdOak9VWERfbk1vc2VobHM5TmZNNUIxZHluenFPVVQ2bFJtbHVJSThDXzJn?oc=5",
+                    "pubDate": "12-24 09:28"
                 },
                 {
-                    "title": "《集中市場十大漲幅》 展達、PG-KY、泰福KY、錸 德、訊 連｜新聞快訊｜豐雲學堂 - 永豐金證券",
-                    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xSTZHMXYyN2ZvcHpCb29NS1BUNm44X0pmMnJ6amJ2R3E4NlhodmI3TW5wQ3J2ZDh1RGY4ZHY4bnZSYlA2RmtaNEFGdVlWMVg4c0tlRTV4SFJhUkR0R3lMU1RHenhzMDVWNXdCRHVVMFJsa1ViaUE?oc=5",
-                    "pubDate": "12-22 22:11"
-                },
-                {
-                    "title": "台股綠光中還「這19檔突圍漲停」！生技股逆勢5檔亮燈 大飲、中環、錸德也爆量上衝 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQZVFZallLMXVtY1FoT0VjOXZ4aFBVTlZhYTl1Q0NjY2xoTzBBb0R1aERjd25XU0dmQ1NodjhtSGJ1RWh1RWxFWlpRMW1BbkVoVXBaQm9ZdFNiZXBQRnRiU0lJeHBlc0Nnek5ONUlWWEVMZTF0bzNJb0JzNFNCRGdWcnQtT1pWaWpubUVud1NjMm50Vm1xV3BQYnlKd3NQaktKOWU1XzRPUFVLTmpjcnQwXzBQZVRkSUN0c2lacWNFc1FPOXhRcVM5M2hWTlNMc3NROEVwbTVEQnlUa3FvWmU3U0V5SHBYU0FiYkVOLXZVWS1oampIb1p0VjRUYWZLNG5JWEliXzdaRFJEZ2VrdWc1bzB2dWRSenViZ25jRmdaeXJUT1hVOTJuQ1RSUENIOU9kQUYtSERiUEl0X0lnN0NNM1NhN3JDZVhwam1RdUhsbWlvXzdrY3htVGdkX0k3bm1LcmdjN1prb3psQjBzTXVtODJmM19TWWhka3V0TzFPV0c3cnR2?oc=5",
-                    "pubDate": "12-23 09:41"
+                    "title": "《台北股市》盤中焦點股：楠梓電、可成、凌網、光寶科、信驊、大聯大 - 富聯網",
+                    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZEdJYjdoeGxhTFRaU01Rd0ozRmRpdlNLQVhwLVlhMTZ1dllqSVBrbGEyQnl5LUR5dUtJaEpPMFV5em96MTJfRlg4QUx2ZC1HWkQ1cFEwQTdKbTk1Um5MNlN3czI5M2o0eE1VVERUTkxoZFd3dERBTHJ6U1RNbXpDN01FOGhobWgx?oc=5",
+                    "pubDate": "12-24 10:08"
                 }
             ]
         },
         {
-            "code": "3596",
-            "name": "智易",
-            "close": 208.0,
-            "volume": 25211,
-            "percentage": 9.76,
+            "code": "2359",
+            "name": "所羅門",
+            "close": 122.0,
+            "volume": 16420,
+            "percentage": 9.91,
             "news": [
                 {
-                    "title": "智邦淪唯一殺跌停通網股！安瑞-KY漲停、中磊智易翻紅…外資「狠評目標價」曝光美仍未撤管制出口名單 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxObkJETGl4X3RRZDNVSlAycmdDdDgtRlhDZjJROHR4ZU13QktZcnNzTV82MVhCLTRKbHVBRjV3bklJcDRUeVJnTkI5Vk80R2hFOXFmbGpVbU9zUWFZUmsyakJjVXFKalQ0Tk01LUtJUS1WVzhvZHdEbUFOZXlXMVBHUG0ycERCMnk2aUw2TzVYTldoMS1ycjBfd0ZWUGN3ODJLNmhoaG1vNnVoY3V2TlBxNVhkLThELWI4YXdlV0VCNkF0OUJqUmxMMUtyMEE2czhlRzRHWFJSN2U3WlI1WTVGeWdndk5YZ0U2dzFsVl85c0FXTmMzenlHX28ydlJFMExVOVBwaDNkVU1SSHdic1p2ZndPQVRJTG1MWUkwTzJjSzJueUI1LTJkU0U2b2xjRC04Sl8xd1BHOUw0bEp6WXNsaVg4cklMdk8zWWlBWG5CM1hZRk0?oc=5",
-                    "pubDate": "12-23 10:35"
+                    "title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月 - 永豐金證券",
+                    "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxObkh3SkJJWUtCRHktQjlkVWpYS1hLdXNtLXFYYWpCcFJnc2FnUEgyNEFqUVh4SVNkejdLMWpYWWIwWnFwbVk5ZXJ6SHRUS2NORWoxNEpMeHRIUzZzYlhwdlZjTVB3dXppYkg2d1JtU0ZfMHdfaGZGTm5hVHZzOVVfZTRrV0F5WnVySGkxTnQwS0Y2ODZkazNtYjJFM2pPSUh1c1N5VHdEWHJBdGZrWmk5VVVqNFdZYzdRUmM5TTYydV9KdmVXRTFxRWNqTGZTRGpiMTdfOGtBWmVENWNHUFMyVFRMSk9qSXVfOXpudGZ5LXRLd25jbGJud0JCSW1zdE1KUjhlU0hGWmdyMjR6dUQ3dm4wVlhDRGhrVFMxRUttUzdaQXlzaFVDaHE0eHVCMkRQRVhwNDUteHJUN2NzeUl2YVFoUW1na0xKQnNGNzV5aGdpNXg1SzdOOG1aOFdtNjdUX0VSX25TZzRKMFpoendrWjJYalBNQWxHeUdOd09kTUhVY0JXVWlkalBkUWVyUmdHTjhHd0paM3hYLVdNOFJmWEN2dlZGd1NXUjFuQ2FITi10QmpQd0JqcFVfcVFCcklGZFlhcGhtSUduWG9ZdWUxdng4OVdhd0NPem5PeUk4TDhxMzQwVEQzTl8xSEUzaDJTdE5IZF9rTFVQclZvQU1KRmRQVEZKV1c5X0o0Um55bEZ4T25TNVJVSl9QbDBLLTZjZHc?oc=5",
+                    "pubDate": "12-24 17:55"
                 },
                 {
-                    "title": "今日漲停股｜台股大跌近1400點，資安、網通與生技逆勢突圍，智易、中華資安、東典光電強鎖漲停 1223 - 永豐金證券",
-                    "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYWpjUkpTMDdLQjBIazdqX25WcW82RDhYaXIwMjNaTlhDTnhkNlM2aUhWXzNGR3pVNG5BTlNwdkhEZWJzZ3VOLVhySTJJNXBweXA4ZHluWktQa1h0WXZHZjVVTDVmTTBHZmxudGc2aDdaaXc0N2U2M2tJa0FiUWRTRkx2STRBcnByeFZjTXczNFg4RGQxMjVqc1dYQjlVVW1xTDJaeE9UcGNOMG9xOUg4NDR4b3FVLTNFMURtOF9tSk92d2RzSW1QS0QwakppTlRBWDdUYVQxd0ZLWDRQa21TWHN2LURQRy1EOHRKXzVfVDJVT3NKczAzT3BwbEFnakg4UlJGcms2SDZ5XzY1QXJvYktrVElDd25ENnRNYnhkdUF5YjlOZlRGVmlRQ1BrVGVmeEVvOHRpOXlyTE5aaENrcENKRjkxanNCcWJtM3AxeGZWZWJfTW5ZY01rUThaTW8xRnl5Ujd2RkIwM2lrc0wzVEU0cVlpZTBYLUYtV1pTcGxuSm5uUThISUxtblVlTUpaSU9OQzloSjNmb0pRZUFZVEx5RjFCRTF1RE5UaXZYU1lja3FzOWxtc0laUmRFVHQzdzRKa3lPeGxfOFZiM0E3UWRSV3FaZVpoZEZ6QktMRFFCYnJnM0Q0MHRYSWhLWlZBZEhPUGI3NUpSR2tFUnhmYnV5U3pwS3Y2bjlJMXp5TWV1dVJxWGtWSkNlbEppdzNsWWRXOEFvTnN1TklIUTFBbS1Rb3RVQllRLTU3UjVEOUFselNEZFE?oc=5",
-                    "pubDate": "12-23 16:44"
+                    "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3RCeThPdUhMT1kwdjdEYUNYMU8tLWdESDBodm5JaDdOYV9KWXVmZU1xRGJMc05wZlBwQ005Q1Fqb25QQklaNW94dDFCU3BtSjZwbTNqZzhNNDJxajlTNFN6YkpqS1VjNFU3YVlYOFgzbElJMVY1RnZYdjF0emgwZ0h6MVJVR0luQVhsQ1pn?oc=5",
+                    "pubDate": "12-24 11:56"
                 },
                 {
-                    "title": "【最新消息】低軌衛星訂單到手，「CCL廠」大漲重返500元！-起漲K線 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb29meVltbXB3aXhsdkZOTmQ3V3ZNMXZCQ18yRXZVZzg0WFktUmFqQzhfamhOTDhiZlBXek9xaDF2YnFjNzQ1NGl3TUVsS3JfcHNoeDd3eVdDWlZPY25QUzBEcjh1MDhkMnMwQUkxdHF1emZmYzBNN1BfME42a2FwaGZNYkw?oc=5",
-                    "pubDate": "12-23 16:21"
+                    "title": "機器人概念股重啟攻勢！和大5檔衝漲停 所羅門、昆盈漲逾5% - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPaU52LVFlV3N5eDl6Tm5HYmpXT3NiMlBUSm5xNDZ3QlVabzlQWHpmTDdpRy1ad1RhTVBoaGZaaHFwY0gwdF9VZDljWVI3NFU1Zi10NV8tX2ozNHhtSVB6dnFCbnphY3Jhb1haMlp2UHB4VWpBeEJCZEpqYi14UjM4eVhMSkMyOENLTXFGTi1pcEFQR0lXOU9ZemhyVkc4am9wSGtBRWMxams3Y01tQ1JUeGZhWVJ0S0otaVBqWE1QcnJTUGpaTjFYS0lKWGJzN3lMYk5LQmx1ejlRYzFFTzlPclFvMHRuQ2pULVRuQWY3SW5ULUktbDR2TWMzU0gyTzdxMDVDSFVHZUVqYm1RWXUteTdRWk1HRXlHSHdSbjdTLVJPNDR3RUZtQzI3VGVpa1p3RFhJVzNaenFDeWI3VmFUZ0RjMFVkU0ZDQXBpeW94d3FoUGQ4bkhtdldVanA4eGgtYkpnd3FiTEI4RGxfU290SVF0TC1sRUJuZjRxMlN5c1R0OGdpVTU1bkFWYw?oc=5",
+                    "pubDate": "12-24 11:27"
                 }
             ]
         },
         {
-            "code": "5203",
-            "name": "訊連",
-            "close": 71.9,
-            "volume": 4541,
-            "percentage": 9.94,
+            "code": "2365",
+            "name": "昆盈",
+            "close": 25.7,
+            "volume": 5903,
+            "percentage": 9.83,
             "news": [
                 {
-                    "title": "【10:50 即時新聞】訊連(5203)股價走強，市場聚焦資安與影音軟體題材 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVhjUDZ4cUNEUkNicjhETU8tbWE5Tm5PcEhvWDFCc2V1ZDA1TFV0RDVvYVp0aDQzT2JPVGZ5T1NSdUVWLUJKQ20yYnROa0NiSnJDM2tnNkk4ZVJjOHJkTzlZWlhBRnJTX1JmbnFjZ21hLTI4bUF6RFBHRXAwenFaUU45Q25uc2JTNWFuTnhn?oc=5",
-                    "pubDate": "12-23 10:50"
+                    "title": "機器人概念股重啟攻勢！和大5檔衝漲停 所羅門、昆盈漲逾5% - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPaU52LVFlV3N5eDl6Tm5HYmpXT3NiMlBUSm5xNDZ3QlVabzlQWHpmTDdpRy1ad1RhTVBoaGZaaHFwY0gwdF9VZDljWVI3NFU1Zi10NV8tX2ozNHhtSVB6dnFCbnphY3Jhb1haMlp2UHB4VWpBeEJCZEpqYi14UjM4eVhMSkMyOENLTXFGTi1pcEFQR0lXOU9ZemhyVkc4am9wSGtBRWMxams3Y01tQ1JUeGZhWVJ0S0otaVBqWE1QcnJTUGpaTjFYS0lKWGJzN3lMYk5LQmx1ejlRYzFFTzlPclFvMHRuQ2pULVRuQWY3SW5ULUktbDR2TWMzU0gyTzdxMDVDSFVHZUVqYm1RWXUteTdRWk1HRXlHSHdSbjdTLVJPNDR3RUZtQzI3VGVpa1p3RFhJVzNaenFDeWI3VmFUZ0RjMFVkU0ZDQXBpeW94d3FoUGQ4bkhtdldVanA4eGgtYkpnd3FiTEI4RGxfU290SVF0TC1sRUJuZjRxMlN5c1R0OGdpVTU1bkFWYw?oc=5",
+                    "pubDate": "12-24 11:27"
                 },
                 {
-                    "title": "《集中市場十大漲幅》 展達、PG-KY、泰福KY、錸 德、訊 連｜新聞快訊｜豐雲學堂 - 永豐金證券",
-                    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xSTZHMXYyN2ZvcHpCb29NS1BUNm44X0pmMnJ6amJ2R3E4NlhodmI3TW5wQ3J2ZDh1RGY4ZHY4bnZSYlA2RmtaNEFGdVlWMVg4c0tlRTV4SFJhUkR0R3lMU1RHenhzMDVWNXdCRHVVMFJsa1ViaUE?oc=5",
-                    "pubDate": "12-22 22:11"
+                    "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbms5LWV4cXFobFh3SGdKS0VXUkNuZVZfMjQtcUNsN3RRX2dNbnFyU0ZHRVJPc3hMYlZoNE1kcVhaNGQyVWJWQ1U5ZTJyY09LSVJVclVZamdxeE51ZUlJUWMxV1FSbjRrNlBoMDNlMVQ0QUppV1g0TW9feEgtLTFuUXItS2plRlVwLVJ5ZE93?oc=5",
+                    "pubDate": "12-24 10:31"
                 },
                 {
-                    "title": "5203 訊連 - 😮‍💨 帳號太多也有小確幸 竟然還有殘存小便當🍱 - 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0TTFUSGZ3MXJJNzl3VXB5amhYYkJLZXUyUkx2aXRVcXF5anVDeENpLTgzQXBuSXRMQ2MxUWZiZkZlWjMzOEdkN3pvRGFRa3p5cjNfbXhwc0E?oc=5",
+                    "title": "2365 昆盈 - 攻擊K棒沒破 持續加碼 - 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NWWRHWmNsbVFMSndNUmFDcnQ1TXV3VUlXN2RRbHZPcFA4eElScURJZktXRU1OUWpMSFItZk5qUDVadFFzNkVXX3JNLVhpQTVXck9MVTR2NGw?oc=5",
+                    "pubDate": "12-23 10:45"
+                }
+            ]
+        },
+        {
+            "code": "2380",
+            "name": "虹光",
+            "close": 11.15,
+            "volume": 380,
+            "percentage": 9.85,
+            "news": []
+        },
+        {
+            "code": "3017",
+            "name": "奇鋐",
+            "close": 2325.0,
+            "volume": 3233,
+            "percentage": 9.93,
+            "news": [
+                {
+                    "title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月 - 永豐金證券",
+                    "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxObkh3SkJJWUtCRHktQjlkVWpYS1hLdXNtLXFYYWpCcFJnc2FnUEgyNEFqUVh4SVNkejdLMWpYWWIwWnFwbVk5ZXJ6SHRUS2NORWoxNEpMeHRIUzZzYlhwdlZjTVB3dXppYkg2d1JtU0ZfMHdfaGZGTm5hVHZzOVVfZTRrV0F5WnVySGkxTnQwS0Y2ODZkazNtYjJFM2pPSUh1c1N5VHdEWHJBdGZrWmk5VVVqNFdZYzdRUmM5TTYydV9KdmVXRTFxRWNqTGZTRGpiMTdfOGtBWmVENWNHUFMyVFRMSk9qSXVfOXpudGZ5LXRLd25jbGJud0JCSW1zdE1KUjhlU0hGWmdyMjR6dUQ3dm4wVlhDRGhrVFMxRUttUzdaQXlzaFVDaHE0eHVCMkRQRVhwNDUteHJUN2NzeUl2YVFoUW1na0xKQnNGNzV5aGdpNXg1SzdOOG1aOFdtNjdUX0VSX25TZzRKMFpoendrWjJYalBNQWxHeUdOd09kTUhVY0JXVWlkalBkUWVyUmdHTjhHd0paM3hYLVdNOFJmWEN2dlZGd1NXUjFuQ2FITi10QmpQd0JqcFVfcVFCcklGZFlhcGhtSUduWG9ZdWUxdng4OVdhd0NPem5PeUk4TDhxMzQwVEQzTl8xSEUzaDJTdE5IZF9rTFVQclZvQU1KRmRQVEZKV1c5X0o0Um55bEZ4T25TNVJVSl9QbDBLLTZjZHc?oc=5",
+                    "pubDate": "12-24 17:55"
+                },
+                {
+                    "title": "【09:44 即時新聞】奇鋐(3017)股價走強，市場聚焦AI水冷散熱題材 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGtBcTJJdXVmM1VhcHNuQmQzWlZoZXdpN1NIX0NGQl91MWw3cDhwSERYSk9fRTk4OThjN2QydmY5NU1vN1haZFIxeXNsb1U0SjhrektIVTIwT1lHWmZMaXhndW1VdVo0V29Ob3Y1MC1jLW15QTNJZ1d5bU96R0Fob0xkblR0YUV2SHZkMHp3?oc=5",
+                    "pubDate": "12-24 09:44"
+                },
+                {
+                    "title": "奇鋐跌停隔天漲停，為什麼還沒回本？26檔跌停股都一樣 - 玩股網",
+                    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XaUw0R2tkQ3ZUMk9qb2lGTWZJSGtJUG52TXlrOEFUWGdDRG1leVd6RDRaUFAyY3dZbl9MNW9IcDU0VXVxaXVnVExhWjBwTTlfVXZlbg?oc=5",
+                    "pubDate": "12-24 15:47"
+                }
+            ]
+        },
+        {
+            "code": "3653",
+            "name": "健策",
+            "close": 4925.0,
+            "volume": 847,
+            "percentage": 9.93,
+            "news": [
+                {
+                    "title": "健策(3653) 個股概覽 | 個股 - 股市 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2WG82dDc0UXEzaDl4ODhSVXJ4SFlQME91c0Y5a1RKc3VNeXBFRk9XRGo4T29CUGJndE1zcWVFQURUc29ySExTVGhBcjI1cWZleFBn?oc=5",
+                    "pubDate": "12-24 17:44"
+                },
+                {
+                    "title": "【10:11 即時新聞】健策(3653)股價走強，盤面聚焦伺服器散熱題材 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejgxRDNSUnFXWlh6MGlyS0xQV3NPQWdsWk5NZzkyeERmMm50MDdmTUd2MS0xZXNMa1VCdnJTd3pqTUFObF9mVV9sR3FJcTA0Tm9DNXFNcEs1UUdZWWtmazRzb0JoVmtwRHlZZm1DbTZVT2o4Y3dUUFNTenlRY3JMcE00TThzX0Q2djRiY05B?oc=5",
+                    "pubDate": "12-24 10:11"
+                },
+                {
+                    "title": "台光電、日月光、健策、南亞全上榜！2027抱股過年就看這9檔？超馬芭樂揭「台積電概念級」原物料黑馬！ - 優分析 UAnalyze",
+                    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oemt4am1PcXUyRTNUY09kUHA5YzU4THJUVkxZZG5Db3lIa1VLUHA0VlNleC14aHVLdXowRFp2dS0xdExZd05FMkd0emVRdU1CWmZhV3FB?oc=5",
                     "pubDate": "12-23 09:20"
                 }
             ]
         },
         {
-            "code": "6214",
-            "name": "精誠",
-            "close": 235.0,
-            "volume": 6019,
-            "percentage": 9.81,
+            "code": "4195",
+            "name": "基米-創",
+            "close": 12.65,
+            "volume": 136,
+            "percentage": 10.0,
             "news": [
                 {
-                    "title": "【09:50 即時新聞】精誠(6214)股價走強，市場聚焦AI資安與中小企方案 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm1fSmVuMlg3eFV4TFBBUDZhTHRCdndSTWlmRkcyUHA2OUozNTktX0tTTTllNjZuclg0ZG5MNzdYOVBQcU9yTGdmMk5XeXpHN1JIZDd2QzY4b0tiZWZfYjNTbWRXSTZRNXg4ajRSN0o4MXVvWk9lR2dmTG5RbmZJR0I2eEdDVk8wU0pSRTBn?oc=5",
-                    "pubDate": "12-23 09:51"
+                    "title": "台股耶誕行情量縮漲768點收復38K！機器人狂飆、矽光子兩樣情- 證券 - 工商時報",
+                    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XSEtiXzVfbVVKaUpRWnlOaHdjX1Y1N1FEWW5CTlkzX3ZnbGtJYkpMUTcxN1ZSM0xjZjNub3FfSnVvaml6NzlUYUYySXRaejVsTnhZOF9OSVA1QzMzWnZV?oc=5",
+                    "pubDate": "12-24 14:07"
                 },
                 {
-                    "title": "精誠（6214）主力有人喊愛－熱門話題｜股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zLTVDZ0tCY3FMa3hyT1JubnhaUlkxR0dtZEFHSGVaLTB1QWFoeDN0WUFPVzV6NmZfamhSSk9NSUJQbXl3VjNPbHJ4eTA3ZmNSbmJPclBpa2JmaE91d0E?oc=5",
-                    "pubDate": "12-23 14:05"
+                    "title": "【12/23日股價跌幅】欣耀(-23.39%)、漢達(-8.72%)、厚美德(-8.38%) - 生技投資第一站-Genet觀點",
+                    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UMXFpTi1nN0lNbUYweGpSeVpJNHBPMEVHVjFlbjl2em1hc0NnSDZoaHdGd3JGTWVVczlNTW5oZjBkblZvdlJ4MDY2RHM3Qk5uNXpDcVJyaGktS2VEdVRXeTZCemIzZGIyZGpHMmo2MA?oc=5",
+                    "pubDate": "12-24 10:33"
+                },
+                {
+                    "title": "間接切入台積電供應鏈！「電機機械股」終結連3跌強鎖漲停板 35檔個股高掛紅燈 - FTNN 新聞網",
+                    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92LXFGRGtOYWpXMlJMRVZlSkxLdUpGSTVCY0lUTGExWTFHdmdRMGVCWE1LSS1hbGR4OS1aSUcwRFR6cV85X0hsZ2NHdw?oc=5",
+                    "pubDate": "12-24 12:00"
+                }
+            ]
+        },
+        {
+            "code": "4590",
+            "name": "富田-創",
+            "close": 78.6,
+            "volume": 741,
+            "percentage": 9.93,
+            "news": [
+                {
+                    "title": "臺灣創新板法說會 富田、奧義賽博展現實體 AI 應用與資安防禦動能 - 經濟日報",
+                    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94TXB3LVJLTG9xTS1WeEtDRFExYXN4c1NBRjJxUVI4OFNIV3hyeU15dXROQ1FTckYyZWpUVzAxZ21Ld2F0Rk1uRUc0Rl9xUW5GbnBKdllZTmxkUdIBX0FVX3lxTE5FTE1zUE5BNUdPXzE5MWU5Mm13SG1XMjRhb0EyLTJwSHJVRnRabDlvb05OZEVTN1EzbzVWb2s2RngtMkRiaXlNaXotckpTMGpoSGp5TXZfLUZMMDdFTzlr?oc=5",
+                    "pubDate": "12-23 16:00"
+                },
+                {
+                    "title": "今日台股》台積電回神走高！台股終場上漲768點 站回3.8萬點關卡 - PChome Online 新聞",
+                    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcnlHYjR1YkJNdkwtY1U4RDVLdjdPVktJWWZhSzBsLTU0UUE1RHBiWXdQWUtFS2FkMnBVbWxxNlVWMkQ3REhzM2NzajZmQXZGM3liLUd3bmNtTWtnQUt0ak1wV3dULWp3ak04alBlekZNZjk1QTY3NkZ0eFBxMVNTaWVRdnFpSFk?oc=5",
+                    "pubDate": "12-24 14:36"
+                }
+            ]
+        },
+        {
+            "code": "5484",
+            "name": "慧友",
+            "close": 27.75,
+            "volume": 392,
+            "percentage": 9.9,
+            "news": []
+        },
+        {
+            "code": "6108",
+            "name": "競國",
+            "close": 48.95,
+            "volume": 5706,
+            "percentage": 10.0,
+            "news": [
+                {
+                    "title": "競國(6108) 今日股價與討論 - 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRUzZSQ3htMWotUlB0X2FHZFdFZm01UGRIb0JJV1JRa0ZXSUhESUsxQ1hsX1NmajRuVFB6eV8wbEFIbEdJZlVQbkpmOTNqdFhpUk5GeHhGVTAtU1hkYUJ4YmNMUENqZHVHblNMcl9CWTFPX1EwYmc?oc=5",
+                    "pubDate": "12-24 07:35"
+                },
+                {
+                    "title": "【10:27 即時新聞】競國(6108)勁揚逾7%，高檔震盪下營收成長續成焦點 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUp4WTl6alIxTVp5a0kxZmNaTDdrbFl0MzVGV1F6bmpEYVlDeDlkWjFLam5jZlNpT0FLMjlUdWJDYU1pem1xWWZ0azBpTTlNM29qUGxFaHAyY0M4ek9kN0I2MXBKZDM1NGo4ckc3ZnZKSFRtT0pEQzdLV3J6Tmg0a2xRZkRwTHlNemxfYVV3?oc=5",
+                    "pubDate": "12-24 10:27"
                 },
                 {
                     "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUdWUzZwbTg3bE1oRmhXMHhuQmpXeFgxdWVPWEg4bXBBRS1COFQyM1JLSWJDWUstT1FpSDlOQ3A1WE55WlA3RDVUNExmM3JIT21zbl9BRW83eWMzRFBxRWxWQnpValJqR3VHUUlzQ2lKSUZ1WUk1bWpYeTVMVzBQNDZMMXNLc1kwajIzTUpR?oc=5",
-                    "pubDate": "12-23 09:50"
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkNCdnlTMmhuZEZJaTAtR2FVYkluV25oRUEwaFREa0VHRlAzcjBmM3AxZlRlQ1BlQ0xHWGtHb01ZREJ1RlYzeHpuNUtSdGRwd1E5MWY4YTE2Z1Vwdkg2eXQzRDdqNmdPeHZZcUZuTEt3TVNia3htN0hzZGZVdFR0OTlrTmYtUEh2U2ItMnhB?oc=5",
+                    "pubDate": "12-23 11:50"
+                }
+            ]
+        },
+        {
+            "code": "6142",
+            "name": "友勁",
+            "close": 8.93,
+            "volume": 825,
+            "percentage": 9.98,
+            "news": [
+                {
+                    "title": "網通股走勢不一！「這檔」連吞2根跌停終於喘口氣！股價反彈逾4% 友勁強鎖漲停、兆赫重摔6.71% - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQTnlGdGo0Y0RFdU9oZ2sxcXY5RG1lNzRwY2RjcFk5UURYa2Uya0ZtR1Budzlyc3lxSHVpdGRjRFpsbDRHR29hOE1venpyOEFKSzg3b1M5TXcxcTVRRmM1X2NSR0xkTkk0ajRuRExGQXhXSjJZR3dmRk9UbDMtejV2cWpleUpaUzVUVXFLc0lISXdkTWtMaXJKNzJVUmVtWmljckdOTW5WU1lPN2lzNXM0M0Q2Q1dJYi1zZ1ZiX01samVJa0dPQWtoMXU0d2ZwYWszQmFIZ1NlRENjRi1qb3dxU3puX3pxZjE2eGJqblhNblNveHpJdTNPUV9BUjIxZVNHZDI0S3QzRkFSb2xvR21yWDg2WlBDeGQ4RmdmZVpKTllrREJoRjdNc3ZGbGZVcUpIX185TWU5ZU1XbVhEN3NSZmhwaUdOMU1pUk92QmN5MGk1T1FuR2FoZjhwV3RYWm9kVHVZVk5KSDBqZ3pXcnZVY0pkbGlYUFlGSkJQa3h6aVJSdVpXVTBDZXZ3dGgxLWNFMzA1bUNzSHJnREgxTU10QzQxRWFVZks3RkxuN21CbEF1MGZQYXBmU0RFM1E4Unc?oc=5",
+                    "pubDate": "12-24 12:18"
+                },
+                {
+                    "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNUxCQ0VVY2RhY20xaHdGQkU5NWxiM0xtOHhxUEU5dWU1ZkZHbFBjdERjZlFuSzIwVUNuUXFrbTBUcVdsV2wtQ2pMQ0xUZWdpeWhMTzI2dEk5RnI0SFN1aEVqVVdOX2U2UUxDb0hTUWIzRU5fVFk2RkJSTzczcmpOU1R0NENjZVdQNnk3RWNn?oc=5",
+                    "pubDate": "12-24 09:41"
+                },
+                {
+                    "title": "11月營收連2月年增 法人看好友勁明年EPS有望轉虧為盈 - LIFE 生活網",
+                    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQZlR1V1lOVlRoZTF4cS1fbHc0dDN5RHRzVERwOW40TnpDeU1BWjZrWm1SVTRKWnpyWmpwSVBPQnNKNWlMYUozdEQ1Vi0wYkJ6V29hbWpQaEN2SzVabXBwalNtZmR5VmZra3ltRXk4Wk92S09UeU5iWjFUUE5yRW9YQ1VxelRhMC1kLXljOHFwYjdOTEtCU0NjQVZVYWhtZWN4V2NBdFluWmlXYWRWQkNFTzZPNHpxUXFVM3VuaDY3Rm9RQlFETURJaWw1NjVRUlVlZ0pnM19hRTk1UURnX2ppTmhTVkx1UGlpY2pycUM2UFotWVpYZmt2Y0xlTjhmUUF3cW5MQ0hDT281Xy1maWNGYkE4Zmc3dzVNeWR4UmtseTM1RFNERThjeHpHa1JtSFVPUng1VTVmT2tyZ1JJRXpKMUxtMjJOTXdEZTVZRg?oc=5",
+                    "pubDate": "12-24 18:56"
                 }
             ]
         },
         {
             "code": "6541",
             "name": "泰福-KY",
-            "close": 27.6,
-            "volume": 281,
+            "close": 30.35,
+            "volume": 277,
             "percentage": 9.96,
             "news": [
-                {
-                    "title": "6541 泰福-KY - 奇怪奇怪真奇怪- 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBULUprMU12VHZPMnEtc2pIWGpsZEtSTXhfWXJyd0huc1JmUnYxYzR6SEN3TkUyd05HY2pnX3hTX2hlMmg5RGU4c1FiMy14aWdseldrVURRMDE?oc=5",
-                    "pubDate": "12-23 09:14"
-                },
                 {
                     "title": "6541 泰福-KY - 別忘了泰福是幫浩鼎的ADC進行CDMO生產！ - 股市爆料同學會 - CMoney",
                     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10Nk5kN0xUeUhWcjV0dkhjS1VOQ2pWX051TVVJRjlrajVxMEJ3WVNkWmE4R1pndjFVbDd1SmxULXlCR1ZjZmtmMnlxck9DUlYtbjRma29KVHE?oc=5",
                     "pubDate": "12-23 09:55"
                 },
                 {
-                    "title": "台股綠光中還「這19檔突圍漲停」！生技股逆勢5檔亮燈 大飲、中環、錸德也爆量上衝 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQZVFZallLMXVtY1FoT0VjOXZ4aFBVTlZhYTl1Q0NjY2xoTzBBb0R1aERjd25XU0dmQ1NodjhtSGJ1RWh1RWxFWlpRMW1BbkVoVXBaQm9ZdFNiZXBQRnRiU0lJeHBlc0Nnek5ONUlWWEVMZTF0bzNJb0JzNFNCRGdWcnQtT1pWaWpubUVud1NjMm50Vm1xV3BQYnlKd3NQaktKOWU1XzRPUFVLTmpjcnQwXzBQZVRkSUN0c2lacWNFc1FPOXhRcVM5M2hWTlNMc3NROEVwbTVEQnlUa3FvWmU3U0V5SHBYU0FiYkVOLXZVWS1oampIb1p0VjRUYWZLNG5JWEliXzdaRFJEZ2VrdWc1bzB2dWRSenViZ25jRmdaeXJUT1hVOTJuQ1RSUENIOU9kQUYtSERiUEl0X0lnN0NNM1NhN3JDZVhwam1RdUhsbWlvXzdrY3htVGdkX0k3bm1LcmdjN1prb3psQjBzTXVtODJmM19TWWhka3V0TzFPV0c3cnR2?oc=5",
-                    "pubDate": "12-23 09:41"
-                }
-            ]
-        },
-        {
-            "code": "6550",
-            "name": "北極星藥業-KY",
-            "close": 20.9,
-            "volume": 6126,
-            "percentage": 10.0,
-            "news": [
-                {
-                    "title": "新藥族群盤中回檔，法人回補會先回到誰？-許明哲的產業筆記本 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORzN4eFZhQ1lFRUZfQjY4eklFai1yVVcxLXg2SVVJbVY1X3AzWm53X3IxX2hqSWM1ZW93V01BZjVudjJFVDM3dlE1Zm5YanJKQXU3QkNrYnVuczI4RUNGTUxMc3VfMW5HSldXZ2ZxdDBaUTB6eVNDbzh5RzUwM1dJdmF3?oc=5",
-                    "pubDate": "12-23 14:54"
+                    "title": "【12/24 產業即時新聞】新藥研發類股盤中震盪跌2.35%，個股表現分化、泰福-KY與浩鼎逆勢亮燈強彈 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkxKQ0hkemdtQzdTeDdIMEJpdGRDZ3FmWGlleXcwczhJTERndFcyNk1LMG5XZGxvaGt4T1N6M2hzN1JDb3MxNkFxN21GN1FxZjlWcEZvc0FzVUw4cDFha0I5Y1hSVDhTek9SaHhHMzgyQkFGZ0pxcHFwcDZ3VXNZV3M0SXcwUEczYkdWSWpn?oc=5",
+                    "pubDate": "12-24 09:51"
                 },
                 {
-                    "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFlHZl9oMmVNT1lWd2tqRmN1TVYyVGpuVW11cEFxQWFPN09iRE03OW40RjlMV3UtOXBNZmNGZnFCZHIwMkFIU1VoemlRWDhEV0wxRzVwQ2h1UXphNTBDNVVhdkIzMHliUFNHdzlSMjY0MFlYRmMtTGZEZF9fSF9rSTVJU2R0NW42M2lLdW1R?oc=5",
-                    "pubDate": "12-22 12:26"
-                },
-                {
-                    "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUlyWEs5V1MyRWF5QWc3UGhwVHNqM1ZqRTRoX0xLNTVRMlF5clZIMjN6RnFaaXc2dWhRbDVLaTdWWnlCN2RFMkVLektlNmdqOEx6WU9uQmY1bkphcnA0OThaQjFxc2tBVnROOHl5bXV5aElZaWpzVl91UlpLNHBKYmdyaUY1MFNFQWxZYnBR?oc=5",
+                    "title": "6541 泰福-KY - 奇怪奇怪真奇怪- 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBULUprMU12VHZPMnEtc2pIWGpsZEtSTXhfWXJyd0huc1JmUnYxYzR6SEN3TkUyd05HY2pnX3hTX2hlMmg5RGU4c1FiMy14aWdseldrVURRMDE?oc=5",
                     "pubDate": "12-23 09:14"
                 }
             ]
@@ -199,10 +291,15 @@
         {
             "code": "6838",
             "name": "台新藥",
-            "close": 19.15,
-            "volume": 1156,
-            "percentage": 9.74,
+            "close": 21.05,
+            "volume": 968,
+            "percentage": 9.92,
             "news": [
+                {
+                    "title": "【12:15 即時新聞】台新藥(6838)股價走強 聚焦生技題材買盤延續 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWRSd0hjeE5DdFdfbWVyQ3QtVlI5V053eDVCeTMxTHo3S3dRSjFFOVlqM0NuTUtuN0tweERSWUJDcVNONXM3TENjNGlCR2sxTWh6QXhtZmx2VGtkVGRFR2ZvWDhvdnNJWnppRUxPRVozS2t2Rm9GcjA1TlFnOVNLdXRwVENRbDJLVHU2OG93?oc=5",
+                    "pubDate": "12-24 12:15"
+                },
                 {
                     "title": "6838 台新藥- 台康生明年CDMO掌握過半；自研藥加速實質挹注- 股市爆料同學會 - CMoney",
                     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XcVlEaWl2NTdUTU9MMUtsYlI0c2lmMENFaVRoMmJ1UlFxZEFISnJReDl4WTZkV2pOaHVDUXJOcERZeWZKOWFrOGgzY1dUOXY0WGU1OTViWmM?oc=5",
@@ -212,93 +309,78 @@
                     "title": "【12/23 產業即時新聞】新藥研發族群強勢走高，多檔亮眼個股集體表態、資金點火生技板塊 - CMoney投資網誌",
                     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRE9UODIwM3dNQ2VES3Z0VUlOUFRZV2M2OTNoZlNNLTFFQTREYXFiZi04R2pxQkx2M3prVmlBMW1JT09vejhsV2hTNGwwWlRFdHRWMFFLN0lreE84aVhJNnc5czdPdGxRbFg2WjJ4SmVhTDNnR3dESXRVSkJVZUp5V1RBQnFBQ1M2YWhJR05n?oc=5",
                     "pubDate": "12-23 09:30"
-                },
-                {
-                    "title": "【台股盤後】權值股領跌台股重挫1396點收37271點跌破5、10日線| 金融 - 非凡新聞台",
-                    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zN0hJbVdFUlRiRlc4ZVdWbVZsaGZfZjZRM3dVU3phekZjV09TS3AxenIzT0x5emRwTmJOQUpDTUtROGJxTng1VWxyOXNEZElrV0RxaEhESjY5RTZRTjB3Zg?oc=5",
-                    "pubDate": "12-23 19:42"
-                }
-            ]
-        },
-        {
-            "code": "7765",
-            "name": "中華資安",
-            "close": 675.0,
-            "volume": 15462,
-            "percentage": 9.93,
-            "news": [
-                {
-                    "title": "小金雞中華資安飆2倍破600元大關！中華電信簡志誠：台灣資安能力能量還要提升 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQSVpuaVB4RDVMVnQ2S3hRN0t0Vkc0TmhhT1E5d014dEhHOEkwVWticEhOS21naThRYjlpdWJFN0VOWm9kcjZPbGN6NS0tTVNBUnNPbkNfQUh1UUk5cTNtOXdWQ1hQQk5pSC1zN29wdXhVT2pFT25odG9LYndHMThqeEpMdGo1Mk5nUVp3YUU4bi01T3hTanhkTUN3QXVreW1CQnYxVENwb25KRVoyU1VacF9SMGpyenJmdDZuQTVod2JYbEZ1dmVYXzZMbDY1VWo0aUtuX014WlZjSzN6RkdIRzhRNE9xVXlQSmdXNm5UazZRSUpERWJaR29GTldQRFpSaHZxbXR6R1JXazZHNDk1UmdDNVlmaEJydU44eU1MdElMM21uM1JTdGlTeV91eVh2ME9INDF2TW1sUV9yeTdVbzc2ZWU4bmlIMndKdlczVEpxcFNuMHh4bmVrT0VRel9PZUNVbGN6Vk5FQ0xsLVAwdHpmUkVmNVBoS01CVklySUo3TW5HMjFmeFAzVWJIaHA5c0JubXhoX2J6aEZ0cEJwTktrNTQwdkR0NGRQMlNiYmpSWjFMbThyTVhfZGxFY1pTRUJwVllWTzZRZVJKOVBSYXF1bDd0bWlreHRrcTE0U2d2T0YzTEt2eXV6Ulh2NE0xU0xJeko4WUg?oc=5",
-                    "pubDate": "12-22 12:22"
-                },
-                {
-                    "title": "中華資安成長能否持續？ - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCQ2h1Qm1rVjBmbUhwZ3FreDRQLWNpY0JoSG1kejN3U251RVIzeS1wQ0RKYTVFRUk0WWJxNmV0Qjg2S2pBWE1Ib0dDbHNjZVZMMVN6Q0tOamxndlVsYXhsVGtXeWhRXzlxNVc5amFLdHhEUXZjcDl1cm10NA?oc=5",
-                    "pubDate": "12-23 18:46"
-                },
-                {
-                    "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-                    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnNPYnVOek92T1otM2VnUzVackhxX1FEZ04yR1BJTEQ4QTNFWEhfMXQtbUxaNFVRT2JxbURPUkxOeWN4SzlpV0VvT3poN3p3VlF5TjNOOGlKYkctRWJzbUh4VkpmOXVkYi1mRUhJQ254N05aNURLX2pNTTUxaTB0d2hyLWo2R2ZwakVuZlVxQXY?oc=5",
-                    "pubDate": "12-23 18:20"
-                }
-            ]
-        },
-        {
-            "code": "7803",
-            "name": "雲象科技-創",
-            "close": 12.3,
-            "volume": 532,
-            "percentage": 9.82,
-            "news": [
-                {
-                    "title": "《雲象科技-創》出現「低檔長紅」＋量放大 5.1 倍 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yXzlEMU9VNEhsSmh2UW9rUzZEUnhWaHZHVGJtRDVFUXRWYlV3QTBXRDg1T2pXNkVpeV9KYkJkSy1nNHNHZmd4dXJJYjRDYXAtSWVKNG5KNno?oc=5",
-                    "pubDate": "12-22 08:06"
-                },
-                {
-                    "title": "今日台股》權值股倒一片！台股終場下跌1396點 「生技、資安股」一片紅通通 - 卡優新聞網",
-                    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TNkVoSlBqb0t0QmNuMm9FVDI5MW01YlZ6T081cDNDODNZeGYtSE82aURNTDdydXJ4OXBWQ1NSdHU2Q1hTWXFWVXRvSm5zbkVCek10UE1nSkx1Y2Nq?oc=5",
-                    "pubDate": "12-23 13:50"
-                },
-                {
-                    "title": "台股綠光中還「這19檔突圍漲停」！生技股逆勢5檔亮燈 大飲、中環、錸德也爆量上衝 - Yahoo股市",
-                    "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQZVFZallLMXVtY1FoT0VjOXZ4aFBVTlZhYTl1Q0NjY2xoTzBBb0R1aERjd25XU0dmQ1NodjhtSGJ1RWh1RWxFWlpRMW1BbkVoVXBaQm9ZdFNiZXBQRnRiU0lJeHBlc0Nnek5ONUlWWEVMZTF0bzNJb0JzNFNCRGdWcnQtT1pWaWpubUVud1NjMm50Vm1xV3BQYnlKd3NQaktKOWU1XzRPUFVLTmpjcnQwXzBQZVRkSUN0c2lacWNFc1FPOXhRcVM5M2hWTlNMc3NROEVwbTVEQnlUa3FvWmU3U0V5SHBYU0FiYkVOLXZVWS1oampIb1p0VjRUYWZLNG5JWEliXzdaRFJEZ2VrdWc1bzB2dWRSenViZ25jRmdaeXJUT1hVOTJuQ1RSUENIOU9kQUYtSERiUEl0X0lnN0NNM1NhN3JDZVhwam1RdUhsbWlvXzdrY3htVGdkX0k3bm1LcmdjN1prb3psQjBzTXVtODJmM19TWWhka3V0TzFPV0c3cnR2?oc=5",
-                    "pubDate": "12-23 09:41"
                 }
             ]
         },
         {
             "code": "7823",
             "name": "奧義賽博-KY創",
-            "close": 133.0,
-            "volume": 327,
-            "percentage": 9.92,
+            "close": 146.0,
+            "volume": 378,
+            "percentage": 9.77,
             "news": [
+                {
+                    "title": "7823 奧義賽博-KY創 - 上市股價漲幅一週以來排行- 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xaHZtNzZPMkZxNWZLV3NLWG9IcUZ1SUg1Q0ZqaUJfOG9rVGg3QnpLWXk4bGNTVnRUV1phODRoOGJGZXhTb2dUTkJWUVlTTFI2d3FLNXZPeTY?oc=5",
+                    "pubDate": "12-24 17:22"
+                },
                 {
                     "title": "奧義賽博-KY創推低空防禦，日印紐澳續拓單 - CMoney",
                     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBT1pMSE5FcEh4Q0Qxc2JPZ1BIeGU1ZFRkSlZVaXk4akVvdE1zeTRWbzBDUmZxUWt2M2F6Vzc3QnZ4TTQ5dVFhYzZBWkEtY3hBQWZ6YVVmYmw?oc=5",
                     "pubDate": "12-23 10:32"
                 },
                 {
-                    "title": "7823 奧義賽博-KY創 - 上市股價漲幅近5個交易日以來排行- 股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3dGNhanJ0NzEwblZfdmMyVkZ3aXc4UDhZVG13eEhpd29EV2JQX1czcjNyc3dhb1BBZDlnMVJRc2hvQVNxSWdzektURllZcFZtZkJnVnZQWjY?oc=5",
-                    "pubDate": "12-23 16:27"
-                },
-                {
-                    "title": "奧義賽博-KY創（7823）法說會內容怎麼看－熱門話題｜股市爆料同學會 - CMoney",
-                    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsTVZCQzI1UV9IZFNfSVZDNGtOMEx2SURYR2JzYzQtYUVYQTV3UU9WYk0wSVJSLW9oZlhRT1psb3JoSGN3TjZ4UXhXVHRGbGs2eTRpSUpSOFl6b3J5UXc?oc=5",
-                    "pubDate": "12-22 09:17"
+                    "title": "奧義賽博-KY創（7823）股價這波能到哪－熱門話題｜股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sNlBzNWFPNURkMHhFZHJuSmdwTEZOcTExbU1Kc1FSbjgzTHpEZjBZd0gwNWI5MXhXalA5TExKb3NGMWFudk4yMVVsemNGOW1IX2J0aDVKOXllemJTQnc?oc=5",
+                    "pubDate": "12-23 09:17"
                 }
             ]
         },
         {
-            "code": "8478",
-            "name": "東哥遊艇",
-            "close": 125.5,
-            "volume": 356,
-            "percentage": 9.61,
+            "code": "9103",
+            "name": "美德醫療-DR",
+            "close": 5.29,
+            "volume": 4244,
+            "percentage": 9.98,
+            "news": [
+                {
+                    "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFRUQzVMeVlEeU1lWlB0aGhyVEZ5OHNUYzdLVkhneUVZRE9ocjV2bC1pSU5SRnVQZUEtQ1FCRWNOVkJxbU16SHdzdE9UUUZ0SGFiTE9uMHFVTElnZXZTZFNQS1hXdFZIZUFkN3lxSmdiUmx0c0NPVnVreDVuYnVvdUFYTGwtSThoQ3M4eUNn?oc=5",
+                    "pubDate": "12-24 10:08"
+                }
+            ]
+        },
+        {
+            "code": "911868",
+            "name": "同方友友-DR",
+            "close": 0.78,
+            "volume": 1820,
+            "percentage": 9.86,
             "news": []
+        },
+        {
+            "code": "9919",
+            "name": "康那香",
+            "close": 12.2,
+            "volume": 1566,
+            "percentage": 9.91,
+            "news": [
+                {
+                    "title": "新疆傳MERS病毒死亡 口罩股恆大、康那香、美德醫亮燈 9檔防疫股又起 - Yahoo股市",
+                    "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQaXctbHc3YUttU2QtLVh4WTQxQkRhUTN2Qko0N2V4cG5Da3BBUU9LWGR5cm9Ya1Y2aFZYOFAtNDN1UVBoeWVpcllCcm1BNFd5SmN4WkxfUHJWcHpvX2xmRVBJZVd1Rl9YUkl4cUc1WUVXUk5RV0RPOUhBUHZ6b1IwdjZMUU4ya1FLazJOYUpQN1o2aTloOTNxY2o2ME9tcXlfU3ZXdWtTeDVlMVNYSmVESURFUTNKemRveVdtTE05bURPbld1S0Q1S0d4RkNHUTQ3bVp0T0ZxTjIxQzdDLVZ0eFRRdnY1SnRieWl1WFNQNlJ1cnB3ZnZhYVZJTDhyQm9WS1pBTWxjcENkblk2ZVhrZDU1Y2IzbWFWU3pQLXE3bjlrT3NLSEExOG9PQ3h3eTJ1dkVtX1VRcnVTMFp1bl9ib3lIdFl0b2ZXM0pCckZEbENNUmVmRUpmUk5vSW45RkIzWFB2cjdPTzEwRlNkMW9aQjUzMW94S2tPVWlURE1zUzc0a05YVl9pdkhWTTRwU0Itd3ZVeWRlUFRVTFhlUHVyVF91QWIxdVBXWUhMV1BEcUpIV3h5?oc=5",
+                    "pubDate": "12-24 11:33"
+                },
+                {
+                    "title": "9919 康那香- 看來股災算是疫情- 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VHNNWXI1RE5sSFp4akFvUUhjUGpzSko0R3E3T2pwdzdwVkJkQlRLN3pNOWo5dWlSVHYxaWxnZDF4MGgzbW1sdWFJQlhUMk9xNFB1Y0ZTVDY?oc=5",
+                    "pubDate": "12-24 10:56"
+                },
+                {
+                    "title": "9919 康那香 - 本人來預測一下，下週一跌停 - 股市爆料同學會 - CMoney",
+                    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hb2RDeFhTbGdrQ0RDUnk4bzdmMVo2V0lIWDRBZUZtRXl6aVBWQ3Y1cy05OFExSmg3bnFOWEx2MUFpLV9YSmVldF9DQmVtdkJHR3RyQ2o0Zms?oc=5",
+                    "pubDate": "12-24 13:58"
+                }
+            ]
         }
     ]
 }
